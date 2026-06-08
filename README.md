@@ -1,16 +1,73 @@
-## Hi there 👋
+# Fairuzia
 
-<!--
-**reachfairuzia/reachfairuzia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on backend systems, APIs, and scalable applications.
 
-Here are some ideas to get you started:
+I build reliable software with experience in:
+- Backend development
+- REST API design
+- Database systems
+- Microservices architecture
+- AI-assisted development workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Technical Skills
+
+### Backend
+- .NET / ASP.NET
+- REST APIs
+- Microservices
+- Authentication & Authorization
+
+### Database
+- SQL Server
+- PostgreSQL
+- Oracle
+
+### DevOps
+- Docker
+- OpenShift
+- Git / GitLab Workflow
+
+
+## Featured Projects
+
+### CLI-Based Migration Tool
+
+A command-line tool designed to automate structured data migration between systems.
+
+Highlights:
+- Reduced manual migration effort
+- Improved migration consistency
+- Added validation and error handling
+
+Tech:
+.NET | CLI | SQL
+
+
+### AI-Assisted Web Application
+
+A fullstack application built using AI-assisted development workflows.
+
+AI was used for:
+- Requirement breakdown
+- Architecture discussion
+- Implementation support
+- Testing scenarios
+- Documentation
+
+
+## Engineering Interests
+
+- Designing scalable backend services
+- Database optimization
+- System architecture
+- AI-assisted software development
+
+
+## Links
+
+LinkedIn:
+https://www.linkedin.com/in/fairuzia
+
+Email:
+reachfairuzia@gmail.com
